@@ -1,30 +1,35 @@
 # Muhammed Aflah
 
-Full-Stack Developer | React • Django • Python
+### Full-Stack Developer
 
-Building scalable web applications with modern frontend and backend technologies.
+React · Django · Python · PostgreSQL
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" width="18"> Portfolio
+Building full-stack web applications, REST APIs, business systems, and developer tools.
 
-[![Portfolio](https://img.shields.io/badge/View_Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://aflah-pp.github.io)
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="30" alt="React"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="30" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="30" alt="Django"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="30" alt="PostgreSQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="30" alt="Tailwind CSS"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="30" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="30" alt="Linux"/>
+</p>
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="18"> Tech Stack
+### Featured Project
 
-| Category | Technologies |
-|-----------|-------------|
-| Frontend | React, JavaScript, TypeScript, HTML, CSS, Tailwind CSS, Bootstrap |
-| Backend | Python, Django, FastAPI, REST APIs |
-| Database | PostgreSQL |
-| Tools | Git, GitHub, Linux, VS Code, Figma, Postman |
-| Learning | React Native, System Design |
+**[Mokvio](https://github.com/aflah-pp/Mokvio)**  
+Open-source mock API platform for creating and testing applications before the real backend is ready.
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="18"> GitHub Stats
+`React` `Django` `PostgreSQL` `REST APIs`
+
+### Links
+
+[Portfolio](https://aflah-pp.github.io) ·
+[LinkedIn](https://linkedin.com/in/muhammed-aflahpp) ·
+[GitLab](https://gitlab.com/aflah-pp) ·
+[X](https://x.com/aflah_x7) ·
+[Email](mailto:aflahpp777@gmail.com)
 
 ![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aflah-pp&theme=github_dark)
-
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18"> Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammed-aflahpp)
-[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/aflah-pp)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/afl_4h)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aflahpp777@gmail.com)
